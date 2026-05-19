@@ -1,0 +1,7 @@
+---
+- name: Test role with module
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  roles:
+    - my_role
